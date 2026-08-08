@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "gobizhelp-skills",
+  "description": "Personal skill collection: reusable workflows and house styles.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Chris",
+    "email": "chris@gobizhelp.com"
+  },
+  "keywords": ["skills", "workflows", "gobizhelp"]
+}

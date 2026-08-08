@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "gobizhelp",
+  "owner": {
+    "name": "Chris",
+    "email": "chris@gobizhelp.com"
+  },
+  "metadata": {
+    "description": "Go Biz Help skills for Claude Code and Cowork",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gobizhelp-skills",
+      "source": "./",
+      "description": "Personal skill collection: reusable workflows and house styles.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Chris",
+        "email": "chris@gobizhelp.com"
+      },
+      "category": "productivity",
+      "keywords": ["skills", "workflows", "gobizhelp"]
+    }
+  ]
+}
