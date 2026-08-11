@@ -10,6 +10,7 @@ marketplace.
 | Skill | Origin |
 |---|---|
 | `karpathy-guidelines` | mine |
+| `landing-page-cro` | mine |
 | `impeccable` | vendored from [pbakaus/impeccable](https://github.com/pbakaus/impeccable) v4.0.4, Apache-2.0 |
 
 Plus four `impeccable-*` subagents in `agents/`, from the same upstream.
