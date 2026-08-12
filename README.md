@@ -9,6 +9,7 @@ marketplace.
 
 | Skill | Origin |
 |---|---|
+| `codebase-context` | mine |
 | `karpathy-guidelines` | mine |
 | `landing-page-cro` | mine |
 | `impeccable` | vendored from [pbakaus/impeccable](https://github.com/pbakaus/impeccable) v4.0.4, Apache-2.0 |
